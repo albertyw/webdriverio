@@ -45,7 +45,7 @@
     "@wdio/logger": "9.0.0-alpha.0",
     "@wdio/types": "9.0.0-alpha.0",
     "@wdio/utils": "9.0.0-alpha.0",
-    "glob": "^10.2.2",
+    "glob": "^11.1.0",
     "is-glob": "^4.0.0"
   },
   "devDependencies": {
